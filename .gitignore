@@ -1,0 +1,7 @@
+*.txt
+*.sql
+company_database/
+Ecommerce_store/
+.ipynb_checkpoints/
+*.csv
+*.zip
